@@ -1,0 +1,13 @@
+{
+  "name": "rockit-seo-aeo-fixer",
+  "version": "1.0.2",
+  "description": "AI-powered SEO, AEO and PageSpeed fixer for WordPress",
+  "scripts": {
+    "build": "wp-scripts build src/index.jsx",
+    "start": "wp-scripts start src/index.jsx"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  },
+  "license": "GPL-2.0-or-later"
+}
