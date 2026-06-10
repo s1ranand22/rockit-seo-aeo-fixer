@@ -1,10 +1,10 @@
 === RockIt SEO & AEO Auto-Fixer ===
-Contributors: rockitweb
+Contributors: s1ranand
 Tags: seo, ai, meta description, pagespeed, schema
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 8.0
-Stable tag: 1.0.2
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,6 +49,7 @@ Data sent to the RockIt Web API includes:
 The AI analysis is powered by Anthropic's Claude AI. PageSpeed analysis uses the Google PageSpeed Insights API. Both are accessed server-side through the RockIt Web service — your site never communicates directly with Anthropic or Google.
 
 * RockIt Web: [https://rockit-web.in](https://rockit-web.in)
+* Source code: [https://github.com/s1ranand22/rockit-seo-aeo-fixer](https://github.com/s1ranand22/rockit-seo-aeo-fixer)
 * Terms of Service: [https://rockit-web.in/terms](https://rockit-web.in/terms)
 * Privacy Policy: [https://rockit-web.in/privacy](https://rockit-web.in/privacy)
 * Anthropic: [https://www.anthropic.com](https://www.anthropic.com)
@@ -102,6 +103,15 @@ Answer Engine Optimization (AEO) refers to optimizing content for AI-powered ans
 5. Settings page — just one toggle needed
 
 == Changelog ==
+
+= 1.0.4 =
+* Changed text domain to rockit-seo-aeo-auto-fixer to match plugin slug
+* Replaced inline style echo with wp_add_inline_style() for font-display swap
+* Removed JSON_UNESCAPED_SLASHES from FAQ and Article schema outputs
+* Updated contributor username to s1ranand
+
+= 1.0.3 =
+* Fixed Plugin URI and Author URI conflict
 
 = 1.0.2 =
 * Fixed all WordPress plugin checker warnings
